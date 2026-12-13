@@ -1,0 +1,46 @@
+{
+  "accent": "#8993a1",
+  "background": "#090d13",
+  "border": "#3e495c",
+  "bw": false,
+  "colors": [
+    "#090d13",
+    "#242d3d",
+    "#3e495c",
+    "#4f5a6c",
+    "#6c7686",
+    "#8993a1",
+    "#bbc1cb",
+    "#f4f5f8"
+  ],
+  "foreground": "#f4f5f8",
+  "muted": "#4f5a6c",
+  "surface": "#242d3d",
+  "terminal_theme": {
+    "accent": "#8993a1",
+    "accent_alt": "#bbc1cb",
+    "background": "#010102",
+    "colors": [
+      "#010102",
+      "#727d8f",
+      "#707d92",
+      "#717d90",
+      "#727d8d",
+      "#8993a1",
+      "#bbc1cb",
+      "#f4f5f8",
+      "#5b667a",
+      "#8591a4",
+      "#8491a6",
+      "#8491a4",
+      "#8691a1",
+      "#8993a1",
+      "#bbc1cb",
+      "#f4f5f8"
+    ],
+    "foreground": "#f4f5f8",
+    "highlight": "#bbc1cb",
+    "muted": "#657183"
+  },
+  "wallpaper": "/home/dagai/wallpapers/walls/wallhaven-lyzdl2.jpg"
+}
